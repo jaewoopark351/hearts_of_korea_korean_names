@@ -1,0 +1,134 @@
+﻿#20261204_kpopmodder: Translate fixed Korean ship names or matching carrier references without changing OOB composition or equipment.
+units = {
+
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Je 3 Hamdae"
+		naval_base = 4056
+		task_force ={
+			name = "Je 3 Hamdae"
+			location = 4056
+			ship = { name = "ROKS 백두산" definition = carrier equipment = { ship_hull_carrier_1 = { amount = 1 owner = KOR version_name = "Baekdusan Class" } } }
+			ship = { name = "ROKS 한라산" definition = carrier equipment = { ship_hull_carrier_1 = { amount = 1 owner = KOR version_name = "Baekdusan Class" } } }
+			ship = { name = "ROKS 금강산" definition = carrier equipment = { ship_hull_carrier_1 = { amount = 1 owner = KOR version_name = "Baekdusan Class" } } }
+			ship = { name = "ROKS 세종대왕" pride_of_the_fleet = yes definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = KOR version_name = "Sejong the Great Class" } } }
+			ship = { name = "ROKS 광개토대왕" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = KOR version_name = "Sejong the Great Class" } } }
+			ship = { name = "ROKS 문무대왕" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Munmu the Great Class" } } }
+			ship = { name = "ROKS 대조영" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Munmu the Great Class" } } }
+			ship = { name = "ROKS 왕건" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Munmu the Great Class" } } }
+			ship = { name = "ROKS 강감찬" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Munmu the Great Class" } } }
+			ship = { name = "ROKS 안용복" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 최무선" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 박위" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 경렬공 정지" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 이종무" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 충장공 정운" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 단동" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 목포" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 김천" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 충주" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 진주" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 여수" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 합이빈" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 비사" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 두막루" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 심양" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 연길" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 제합" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+		}
+	}
+	fleet = {
+		name = "Je 2 Hamdae"
+		naval_base = 7221
+		task_force ={
+			name = "Je 2 Hamdae"
+			location = 7221
+			ship = { name = "ROKS 독도" definition = carrier equipment = { ship_hull_carrier_conversion_ca = { amount = 1 owner = KOR version_name = "Dokdo Class" } } }
+			ship = { name = "ROKS 마라도" definition = carrier equipment = { ship_hull_carrier_conversion_ca = { amount = 1 owner = KOR version_name = "Dokdo Class" } } }
+			ship = { name = "ROKS 장보고" definition = battle_cruiser equipment = { ship_hull_heavy_1 = { amount = 1 owner = KOR version_name = "Chungmugong Yi Sunshin Class" } } }
+			ship = { name = "ROKS 율곡 이이" definition = battle_cruiser equipment = { ship_hull_heavy_1 = { amount = 1 owner = KOR version_name = "Chungmugong Yi Sunshin Class" } } }
+			ship = { name = "ROKS 서애 류성룡" definition = battle_cruiser equipment = { ship_hull_heavy_1 = { amount = 1 owner = KOR version_name = "Chungmugong Yi Sunshin Class" } } }
+			ship = { name = "ROKS 나대용" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 의민 이억기" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = KOR version_name = "Ahn Yongbok Class" } } }
+			ship = { name = "ROKS 진해" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 순천" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 익산" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 안동" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 천안" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 원주" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 부천" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 성남" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 제천" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 대천" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 속초" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 영주" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 부여" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 용정" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 화룡" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 도문" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 훈춘" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 돈화" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+			ship = { name = "ROKS 안도" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KOR version_name = "Donghae Class" } } }
+		}
+	}
+	fleet = {
+		name = "Jamsuham Saryeongbu"
+		naval_base = 848
+		task_force ={
+			name = "Je 1 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS SS-1" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-2" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-3" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-4" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-5" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-6" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-7" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-8" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-9" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-10" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+		}
+		task_force ={
+			name = "Je 2 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS SS-11" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-12" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-13" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-14" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-15" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-16" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-17" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-18" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-19" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-20" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+		}
+		task_force ={
+			name = "Je 3 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS SS-21" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-22" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-23" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-24" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-25" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-26" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-27" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-28" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-29" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-30" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+		}
+		task_force ={
+			name = "Je 4 Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS SS-31" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-32" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-33" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-34" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-35" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-36" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-37" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-38" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-39" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+			ship = { name = "ROKS SS-40" definition = submarine equipment = { ship_hull_submarine_2 = {amount = 1 owner = KOR version_name = "Type VII-K Class"} } }
+		}
+	}
+}

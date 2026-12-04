@@ -1,0 +1,206 @@
+﻿#20261204_kpopmodder: Translate legacy Korean naval names while preserving air names and list rules.
+KOR = {
+	submarine = {
+		prefix = "ROKS"
+		generic = { "잠수함" }
+		unique = {     
+			"SS-1" "SS-2" "SS-3" "SS-4" "SS-5" "SS-6" "SS-7" "SS-8" "SS-9" "SS-10"
+			"SS-11" "SS-12" "SS-13" "SS-14" "SS-15" "SS-16" "SS-17" "SS-18" "SS-19"
+			"SS-21" "SS-22" "SS-23" "SS-24" "SS-25" "SS-26" "SS-27" "SS-28" "SS-29"
+			"SS-31" "SS-32" "SS-33" "SS-34" "SS-35" "SS-36" "SS-37" "SS-38" "SS-39"
+			"SS-41" "SS-42" "SS-43" "SS-44" "SS-45" "SS-46" "SS-47" "SS-48" "SS-49"
+			"SS-51" "SS-52" "SS-53" "SS-54" "SS-55" "SS-56" "SS-57" "SS-58" "SS-59"
+			"SS-61" "SS-62" "SS-63" "SS-64" "SS-65" "SS-66" "SS-67" "SS-68" "SS-69"
+			"SS-71" "SS-72" "SS-73" "SS-74" "SS-75" "SS-76" "SS-77" "SS-78" "SS-79"
+			"SS-81" "SS-82" "SS-83" "SS-84" "SS-85" "SS-86" "SS-87" "SS-88" "SS-89"
+			"SS-91" "SS-92" "SS-93" "SS-94" "SS-95" "SS-96" "SS-97" "SS-98" "SS-99" "SS-100"
+			"SS-101" "SS-102" "SS-103" "SS-104" "SS-105" "SS-106" "SS-107" "SS-108" "SS-109" "SS-110"
+			"SS-111" "SS-112" "SS-113" "SS-114" "SS-115" "SS-116" "SS-117" "SS-118" "SS-119"
+			"SS-121" "SS-122" "SS-123" "SS-124" "SS-125" "SS-126" "SS-127" "SS-128" "SS-129"
+			"SS-131" "SS-132" "SS-133" "SS-134" "SS-135" "SS-136" "SS-137" "SS-138" "SS-139"
+			"SS-141" "SS-142" "SS-143" "SS-144" "SS-145" "SS-146" "SS-147" "SS-148" "SS-149"
+			"SS-151" "SS-152" "SS-153" "SS-154" "SS-155" "SS-156" "SS-157" "SS-158" "SS-159"
+			"SS-161" "SS-162" "SS-163" "SS-164" "SS-165" "SS-166" "SS-167" "SS-168" "SS-169"
+			"SS-171" "SS-172" "SS-173" "SS-174" "SS-175" "SS-176" "SS-177" "SS-178" "SS-179"
+			"SS-181" "SS-182" "SS-183" "SS-184" "SS-185" "SS-186" "SS-187" "SS-188" "SS-189"
+			"SS-191" "SS-192" "SS-193" "SS-194" "SS-195" "SS-196" "SS-197" "SS-198" "SS-199" "SS-200"
+		}
+	}
+	destroyer = {
+		prefix = "ROKS"
+		generic = { "구축함" }
+		unique = {		
+			"동해" "수원" "강릉" "안양" "남포" "개성" "포항" "군산" "경주" "목포" "김천"
+			"충주" "진주" "여수" "진해" "순천" "익산" "안동" "천안" "원주" "부천" "성남" "제천"
+			"대천" "속초" "영주" "남원" "광명" "신성" "사리원" "공주" "창원" "구미" "평택"
+			"광양" "보령" "개천" "사리원" "김제" "상주" "춘천" "김포" "하남" "전주" "나주" "사천"
+			"의왕" "용인" "진남포" "서귀포" "문경" "송림" "오산" "동두천" "거제" "남양주" "정읍"
+			"강계" "단천" "포천" "삼척" "회령" "혜산"
+			"서울" "부산" "평양" "청진" "대구" "인천" "해주" "함흥" "원주" "황해"
+			"원산" "충북" "전북" "대전" "광주" "강원" "경기" "울산" "충남" "마산" "경북"
+			"전남" "제주" "청주" "평남" "함남" "신의주" "경남" "흥남" "나진" "영일" "함북"
+		}
+	}
+	light_cruiser = {
+		prefix = "ROKS"
+		generic = { "경순양함" }
+		unique = {
+			"이사부" "계백" "김유신" "유금필" "양규" 
+			"안용복" "최무선" "박위" "경렬공 정지" "이종무" "충장공 정운" "나대용" "의민 이억기"
+			"충익 곽재우" "사명대사 유정" "김면" "고경명"
+		}
+	}
+	heavy_cruiser = {
+		prefix = "ROKS"
+		generic = { "중순양함" }
+		unique = {
+			"을지문덕" "양만춘" "연개소문" "문숙공 윤관"
+			"문무대왕" "대조영" "왕건" "강감찬" "최영" "충무공 김시민" "충장공 권율"
+		}
+	}
+	battle_cruiser = {
+        prefix = "ROKS"
+        generic = { "순양전함" }
+        unique = {
+            "충무공 이순신" "장보고" "율곡 이이" "서애 류성룡" "송재 서재필" "이시영"
+       }
+    }
+    battleship = {
+        prefix = "ROKS"
+        generic = { "전함" }
+        unique = {
+            "세종대왕" "광개토대왕" "근초고왕" "무열대왕"
+			"정조대왕" "선덕여왕" "현종왕" "진흥왕" "태조 이성계" "동명성왕" "단군왕검" 
+       }
+    }
+	carrier = {
+		prefix = "ROKS"
+		generic = { "항공모함" }
+		unique = {
+			"백두산" "한라산" "금강산" "묘향산" "삼각산" "지리산" "설악산" "오대산" "금정산" "무등산"
+		}
+	}
+
+	air_wing_names_template = AIR_WING_NAME_KOR_FALLBACK
+
+	#Air wings can only be named through archetype
+	small_plane_airframe = {
+		prefix = ""
+		generic = { "Jeontu-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	medium_plane_scout_plane_airframe = {
+		prefix = ""
+		generic = { "Jeongchal-Bihaeng-jeondae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	#jet_fighter_equipment = {
+	#	prefix = ""
+	#	generic = { "Jeontu-Bihaengdan" }
+	#	generic_pattern = AIR_WING_NAME_KOR_GENERIC
+	#	unique = {
+	#	}	
+	#}
+
+	medium_plane_fighter_airframe = {
+		prefix = ""
+		generic = { "Jeontu-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	small_plane_cas_airframe = {
+		prefix = ""
+		generic = { "Gonggyeok-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	cv_small_plane_airframe = {
+		prefix = ""
+		generic = { "Hangmo-Bihaengdaedae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	cv_small_plane_cas_airframe = {
+		prefix = ""
+		generic = { "Hangmo-Bihaengdaedae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+	
+	cv_small_plane_naval_bomber_airframe = {
+		prefix = ""
+		generic = { "Hangmo-Bihaengdaedae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	medium_plane_airframe = {
+		prefix = ""
+		generic = { "Pokgyeok-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	#jet_tac_bomber_equipment = {
+	#	prefix = ""
+	#	generic = { "Pokgyeok-Bihaengdan" }
+	#	generic_pattern = AIR_WING_NAME_KOR_GENERIC
+	#	unique = {
+	#	}	
+	#}
+
+	small_plane_naval_bomber_airframe = {
+		prefix = ""
+		generic = { "Haegun-Hanggongdae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	large_plane_airframe = {
+		prefix = ""
+		generic = { "Pokgyeok-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+	
+	large_plane_maritime_patrol_plane_airframe = {
+		prefix = ""
+		generic = { "Haegun-Hanggongdae" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+
+	#jet_strat_bomber_equipment = {
+	#	prefix = ""
+	#	generic = { "Pokgyeok-Bihaengdan" }
+	#	generic_pattern = AIR_WING_NAME_KOR_GENERIC
+	#	unique = {
+	#	}	
+	#}
+
+	transport_plane_equipment = {
+		prefix = ""
+		generic = { "Susong-Bihaengdan" }
+		generic_pattern = AIR_WING_NAME_KOR_GENERIC
+		unique = {
+		}	
+	}
+}

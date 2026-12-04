@@ -1,0 +1,33 @@
+#20261204_kpopmodder: Translate only fixed Korean ship names; preserve creation effects, DLC branches and equipment references.
+#20261203_kpopmodder: Separate startup gookppong middle power on actions KOR 01 035 research and dlc without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_middle_power_on_actions_KOR_01_035_research_and_dlc = {
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+
+		create_ship = { type = ship_hull_heavy_1 equipment_variant = "Chungmugong Yi Sunshin Class" name = "ROKS 장보고" }
+		create_ship = { type = ship_hull_cruiser_1 equipment_variant = "Eulji Mundeok Class" name = "ROKS 연개소문" }
+		create_ship = { type = ship_hull_cruiser_coastal_defense_ship equipment_variant = "Yi Sabu Class" name = "ROKS 계백" }
+		create_ship = { type = ship_hull_cruiser_coastal_defense_ship equipment_variant = "Yi Sabu Class" name = "ROKS 김유신" }
+		create_ship = { type = ship_hull_cruiser_coastal_defense_ship equipment_variant = "Yi Sabu Class" name = "ROKS 양규" }
+		create_ship = { type = ship_hull_light_1 equipment_variant = "Donghae Class" name = "ROKS 강릉" }
+		create_ship = { type = ship_hull_light_1 equipment_variant = "Donghae Class" name = "ROKS 안양" }
+		create_ship = { type = ship_hull_light_1 equipment_variant = "Donghae Class" name = "ROKS 군산" }
+		create_ship = { type = ship_hull_light_1 equipment_variant = "Donghae Class" name = "ROKS 경주"}
+		create_ship = { type = ship_hull_submarine_1 equipment_variant = "Type II-K Class" name = "ROKS SSM-7"}
+		create_ship = { type = ship_hull_submarine_1 equipment_variant = "Type II-K Class" name = "ROKS SSM-8"}
+
+		else = {
+			create_ship = { type = battle_cruiser_1 equipment_variant = "battle_cruiser_1" name = "ROKS 장보고" }
+			create_ship = { type = heavy_cruiser_1 equipment_variant = "heavy_cruiser_1" name = "ROKS 연개소문" }
+			create_ship = { type = light_cruiser_1 equipment_variant = "light_cruiser_1" name = "ROKS 계백" }
+			create_ship = { type = light_cruiser_1 equipment_variant = "light_cruiser_1" name = "ROKS 김유신" }
+			create_ship = { type = light_cruiser_1 equipment_variant = "light_cruiser_1" name = "ROKS 양규" }
+			create_ship = { type = destroyer_1 equipment_variant = "destroyer_1" name = "ROKS 강릉" }
+			create_ship = { type = destroyer_1 equipment_variant = "destroyer_1" name = "ROKS 안양" }
+			create_ship = { type = destroyer_1 equipment_variant = "destroyer_1" name = "ROKS 군산" }
+			create_ship = { type = destroyer_1 equipment_variant = "destroyer_1" name = "ROKS 경주" }
+			create_ship = { type = submarine_1 equipment_variant = "submarine_1" name = "ROKS SSM-7"}
+			create_ship = { type = submarine_1 equipment_variant = "submarine_1" name = "ROKS SSM-8"}
+		}
+	}
+}

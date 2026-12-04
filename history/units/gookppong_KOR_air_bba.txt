@@ -1,0 +1,48 @@
+﻿#20261204_kpopmodder: Translate fixed Korean ship names or matching carrier references without changing OOB composition or equipment.
+air_wings = {
+	525 = {
+		small_plane_airframe_1 =  { owner = "KOR" amount = 100 version_name = "KP-36 Doksuri" }
+		small_plane_airframe_1 =  { owner = "KOR" amount = 100 version_name = "KP-36 Doksuri" }
+		small_plane_cas_airframe_1 =  { owner = "KOR" amount = 100 version_name = "KA-32 Chamsae" }
+	}
+	527 = {
+		small_plane_airframe_1 =  { owner = "KOR" amount = 100 version_name = "KP-36 Doksuri" }
+		small_plane_cas_airframe_1 =  { owner = "KOR" amount = 100 version_name = "KA-32 Chamsae" }
+	}
+	"ROKS 백두산"  = { 
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+	}
+	"ROKS 한라산"  = { 
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+	}
+	"ROKS 금강산"  = { 
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+	}
+	"ROKS 독도" = {
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+	}
+	"ROKS 마라도" = {
+		cv_small_plane_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KP-36N Doksuri" }
+		cv_small_plane_cas_airframe_1 = { owner = "KOR" amount = 10 version_name = "KA-32N Chamsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+		cv_small_plane_naval_bomber_airframe_1 =  { owner = "KOR" amount = 10 version_name = "KTBC-38 Mulsae" }
+	}
+}

@@ -1,0 +1,48 @@
+﻿#20261204_kpopmodder: Translate fixed Korean ship names or matching carrier references without changing OOB composition or equipment.
+air_wings = {
+	525 = {
+		fighter_equipment_1 =  { owner = "KOR" amount = 100 }
+		fighter_equipment_1 =  { owner = "KOR" amount = 100 }
+		CAS_equipment_1 =  { owner = "KOR" amount = 100 }
+	}
+	527 = {
+		fighter_equipment_1 =  { owner = "KOR" amount = 100 }
+		CAS_equipment_1 =  { owner = "KOR" amount = 100 }
+	}
+	"ROKS 백두산"  = { 
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+	}
+	"ROKS 한라산"  = { 
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+	}
+	"ROKS 금강산"  = { 
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+	}
+	"ROKS 독도" = {
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+	}
+	"ROKS 마라도" = {
+		cv_fighter_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_CAS_equipment_1 = { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+		cv_nav_bomber_equipment_1 =  { owner = "KOR" amount = 10 }
+	}
+}

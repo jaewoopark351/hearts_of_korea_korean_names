@@ -1,0 +1,39 @@
+﻿#20261204_kpopmodder: Translate fixed Korean ship names or matching carrier references without changing OOB composition or equipment.
+units = {
+
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Daehanminguk Haegun"			
+		naval_base = 4056
+		task_force = {				
+			name = "Haegun Jakjeonsaryeongbu"
+			location = 4056
+			ship = { name = "ROKS 충무공 이순신" definition = battle_cruiser equipment = { battle_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 을지문덕" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 양만춘" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 문숙공 윤관" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 이사부" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 유금필" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 장위공 서희" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 인천" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }	
+			ship = { name = "ROKS 평양" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }	
+			ship = { name = "ROKS 부산" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }					
+			ship = { name = "ROKS 대구" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }	
+			ship = { name = "ROKS 남포" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }	
+			ship = { name = "ROKS 수원" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }	
+			ship = { name = "ROKS 포항" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }					
+			ship = { name = "ROKS 개성" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS 동해" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = KOR } } }
+		}
+		
+		task_force = {
+			name = "Jamsu-Jeondae"
+			location = 848
+			ship = { name = "ROKS SSM-1" definition = submarine equipment = { submarine_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS SSM-2" definition = submarine equipment = { submarine_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS SSM-3" definition = submarine equipment = { submarine_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS SSM-5" definition = submarine equipment = { submarine_1 = { amount = 1 owner = KOR } } }
+			ship = { name = "ROKS SSM-6" definition = submarine equipment = { submarine_1 = { amount = 1 owner = KOR } } }
+		}
+	}
+}
